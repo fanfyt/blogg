@@ -23,3 +23,7 @@ Desktop.ini
 
 # OS junk
 *.swp
+
+# exclude nested repos or large folders that are not part of the main project
+/blog-front/
+/blog-back/
