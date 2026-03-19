@@ -24,6 +24,24 @@ Desktop.ini
 # OS junk
 *.swp
 
-# exclude nested repos or large folders that are not part of the main project
-/blog-front/
-/blog-back/
+# Build outputs
+target/
+*.class
+
+# Database
+*.db
+*.db-shm
+*.db-wal
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+tmp/
+temp/
+
+# Project backups or duplicates
+back/
+blog-front/
